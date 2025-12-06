@@ -1,0 +1,13 @@
+{
+  "accordion": {
+    "files": [
+      "components/accordion/accordion.tsx",
+      "components/accordion/accordion-item.tsx"
+    ]
+  },
+  "alert": {
+    "files": [
+      "components/alert/Alert.tsx"
+    ]
+  }
+}

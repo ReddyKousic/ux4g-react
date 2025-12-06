@@ -1,0 +1,16 @@
+{
+  "compilerOptions": {
+    "rootDir": "components",          // <-- NEW
+    "outDir": "dist",                 // output base
+    "declaration": true,
+    "emitDeclarationOnly": true,
+    "preserveValueImports": true,
+    "jsx": "react-jsx",
+    "module": "esnext",
+    "target": "es2019",
+    "moduleResolution": "node",
+    "strict": true,
+    "skipLibCheck": true
+  },
+  "include": ["components/**/*"]
+}
